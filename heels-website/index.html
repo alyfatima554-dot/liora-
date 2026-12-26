@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liora Heels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home">Liora</a>
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#sizes">Size Guide</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="open-cart" class="bag">Cart (<span id="bag-count">0</span>)</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <h1>Step into your moment</h1>
+        <p>Heels designed for long evenings, big days and every entrance in between.</p>
+        <a class="btn" href="#collection">Shop the collection</a>
+      </div>
+      <img class="hero-shoe" src="images/rosa.svg" alt="Rosa stiletto heel">
+    </section>
+
+    <section id="collection">
+      <h2>The Collection</h2>
+      <div class="filters">
+        <button class="filter active" data-type="all">All</button>
+        <button class="filter" data-type="stiletto">Stilettos</button>
+        <button class="filter" data-type="block">Block Heels</button>
+        <button class="filter" data-type="wedge">Wedges</button>
+      </div>
+      <div class="tools">
+        <input id="search" type="search" placeholder="Search heels..." aria-label="Search heels">
+        <select id="sort" aria-label="Sort by price">
+          <option value="">Featured</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+        </select>
+      </div>
+      <div id="products" class="grid"></div>
+    </section>
+
+    <section class="features">
+      <div><h3>12 Styles</h3><p>Stilettos, block heels and wedges</p></div>
+      <div><h3>EU 36 to 40</h3><p>See the size guide below</p></div>
+      <div><h3>Many Colours</h3><p>From classic black to sunny yellow</p></div>
+    </section>
+
+    <section id="sizes">
+      <h2>Size Guide</h2>
+      <table>
+        <tr><th>EU</th><th>UK</th><th>Foot length (cm)</th></tr>
+        <tr><td>36</td><td>3</td><td>23.0</td></tr>
+        <tr><td>37</td><td>4</td><td>23.7</td></tr>
+        <tr><td>38</td><td>5</td><td>24.3</td></tr>
+        <tr><td>39</td><td>6</td><td>25.0</td></tr>
+        <tr><td>40</td><td>7</td><td>25.7</td></tr>
+      </table>
+      <p class="note">Sizes are approximate.</p>
+    </section>
+
+    <section id="about">
+      <h2>About Liora</h2>
+      <p>Liora is a student project brand. We believe a good heel should look elegant and still let you enjoy the evening.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+        <textarea rows="4" placeholder="Your message" required></textarea>
+        <button class="btn" type="submit">Send</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Liora Heels. Demo website for a class assignment.</footer>
+
+  <div id="overlay" class="overlay"></div>
+  <aside id="cart" class="cart" aria-label="Shopping cart">
+    <div class="cart-head"><h3>Your Cart</h3><button id="close-cart" aria-label="Close cart">&times;</button></div>
+    <ul id="cart-items"></ul>
+    <p class="total">Total: <span id="total">Rs. 0</span></p>
+    <p class="note">Demo cart: no real orders or payments.</p>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

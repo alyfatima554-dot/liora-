@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0735f"/><stop offset="1" stop-color="#b4432f"/></linearGradient></defs>
+<rect width="400" height="300" fill="#fdeae6"/><ellipse cx="215" cy="264" rx="160" ry="9" fill="#000" opacity=".13"/>
+<path fill="url(#g)" d="M92 72C130 132 195 180 270 194C320 203 355 214 362 236C364 244 358 248 348 248L352 260L80 260L80 140C76 112 80 92 92 72Z"/><path fill="#d8b98c" d="M80 176C150 180 220 232 290 244L362 236C362 246 358 248 348 248L352 260L80 260Z"/><path stroke="#a9875c" stroke-width="3" stroke-dasharray="6 6" fill="none" d="M82 202C150 205 215 244 300 254M82 230C130 232 170 246 215 255"/>
+<path fill="none" stroke="#f3d9c4" stroke-width="7" stroke-linecap="round" d="M95 77C132 134 196 181 270 195"/>
+<path fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round" d="M92 110C105 145 150 160 190 175"/>
+<ellipse cx="262" cy="172" rx="8" ry="11" fill="#fff" transform="rotate(0 262 183)"/><ellipse cx="262" cy="172" rx="8" ry="11" fill="#fff" transform="rotate(72 262 183)"/><ellipse cx="262" cy="172" rx="8" ry="11" fill="#fff" transform="rotate(144 262 183)"/><ellipse cx="262" cy="172" rx="8" ry="11" fill="#fff" transform="rotate(216 262 183)"/><ellipse cx="262" cy="172" rx="8" ry="11" fill="#fff" transform="rotate(288 262 183)"/><circle cx="262" cy="183" r="6" fill="#f7bd2e"/></svg>

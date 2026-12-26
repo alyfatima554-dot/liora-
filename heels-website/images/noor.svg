@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2528"/><stop offset="1" stop-color="#08070a"/></linearGradient></defs>
+<rect width="400" height="300" fill="#f1ecdf"/><ellipse cx="215" cy="264" rx="160" ry="9" fill="#000" opacity=".13"/>
+<path fill="url(#g)" d="M92 72C130 132 195 180 270 194C320 203 355 214 362 236C364 244 358 248 348 248L292 248C258 248 232 224 200 202C172 183 140 174 122 171L108 260L96 260L84 156C76 122 78 94 92 72Z"/>
+<path fill="none" stroke="#f3d9c4" stroke-width="7" stroke-linecap="round" d="M95 77C132 134 196 181 270 195"/>
+<path fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round" d="M92 110C105 145 150 160 190 175"/>
+<path fill="#e8c35a" d="M262 165Q262 183 280 183Q262 183 262 201Q262 183 244 183Q262 183 262 165z"/><path fill="#e8c35a" d="M300 108Q300 120 312 120Q300 120 300 132Q300 120 288 120Q300 120 300 108z"/><path fill="#e8c35a" d="M92 206Q92 215 101 215Q92 215 92 224Q92 215 83 215Q92 215 92 206z"/><path fill="#e8c35a" d="M335 153Q335 160 342 160Q335 160 335 167Q335 160 328 160Q335 160 335 153z"/></svg>
